@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+railrush_tickets.txt
+railrush.py
